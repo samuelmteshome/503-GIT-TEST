@@ -24,7 +24,7 @@ places = ["Co-Lab", "Perkins Library"]
 # Add your favorite tool, framework, or AI-related software
 tools = ["TensorFlow", "GitHub Copilot"]
 
-Friends = ["alix", "jason", "jake"]
+Friends = ["Alix", "Jason", "Jake"]
 
 # Select one item randomly from each list
 adj = random.choice(adjectives)
@@ -32,6 +32,7 @@ noun = random.choice(nouns)
 verb = random.choice(verbs)
 place = random.choice(places)
 tool = random.choice(tools)
+Friends = random.choice(Friends)
 
 # Final Madlib sentence – feel free to update this if you add a new category!
-print(f"At the {place}, a {adj} {noun} {verb} an AI model using {tool}. {friend} wouldn't get it")
+print(f"At the {place}, a {adj} {noun} {verb} an AI model using {tool}. {Friends} wouldn't get it")
